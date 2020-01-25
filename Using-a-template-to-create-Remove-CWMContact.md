@@ -13,7 +13,7 @@ function Remove-CWMTemplate {
 }
 ```
 We create a new file `Remove-CWMContact.ps1` in the appropriate directory and, update the function name to match.
-We then want to update the URI to match the endpoint we are using.
+We then want to update the `<URI>` to match the endpoint we are using.
 
 ![](https://i.imgur.com/fh9s0bR.jpg)
 
