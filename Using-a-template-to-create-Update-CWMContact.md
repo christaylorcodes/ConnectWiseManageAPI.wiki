@@ -22,7 +22,7 @@ function Update-CWMTemplate {
 }
 ```
 We create a new file `Update-CWMContact.ps1` in the appropriate directory and, update the function name to match.
-We then want to update the URI to match the endpoint we are using.
+We then want to update the `<URI>` to match the endpoint we are using.
 
 ![](https://i.imgur.com/eizrd9K.jpg)
 
