@@ -9,4 +9,6 @@ Navigate to the function in the \Docs folder. Click the edit button in the top r
 
 You can find other sections that need help by doing a quick [search](https://github.com/christaylorcodes/ConnectWiseManageAPI/search?q=%22Fill+in+the%22).
 
+Please always include links to ConnectWise Manage documentation.
+
 This project uses platyPS for the documentation so you will want to follow their [Markdown Schema](https://github.com/PowerShell/platyPS/blob/master/platyPS.schema.md)
