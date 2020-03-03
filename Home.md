@@ -1,7 +1,8 @@
 Welcome to the ConnectWiseManageAPI wiki!
 
 If you are just starting, check out the [Getting Started](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Getting-Started---Authentication) page.
-You can also look at the examples section for some great ideas.
+
+There are some [examples](https://github.com/christaylorcodes/ConnectWiseManageAPI/tree/master/Examples) so you can see how the module is used.
 
 Looking to [contribute](https://github.com/christaylorcodes/ConnectWiseManageAPI/blob/master/CONTRIBUTING.md)?
 
