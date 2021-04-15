@@ -21,7 +21,7 @@ You will want to type all your inputs appropriately
 * any 'reference' - [hashtable]
 * enum - create a validation set
 
-In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body.
+In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body. We can add `parentId` as an alias to help with discovery.
 
 ```
 function New-CWMTicketTask {
@@ -30,6 +30,7 @@ function New-CWMTicketTask {
     [CmdletBinding(SupportsShouldProcess, ConfirmImpact='Medium')]
     param(
         [int]$id,
+        [Alias('parentId')]
         [int]$ticketId,
         [string]$notes,
         [boolean]$closedFlag,
