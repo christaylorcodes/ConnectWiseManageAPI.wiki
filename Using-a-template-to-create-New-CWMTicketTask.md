@@ -4,7 +4,7 @@ We create a new file New-CWMTicketTask.ps1 in the appropriate directory and, upd
 
 ![](https://i.imgur.com/s8V1juH.png)
 
-New enpoints are the most complicated as you need to handle ALL the parameters listed in the schema.
+New endpoints are the most complicated as you need to handle ALL the parameters listed in the schema.
 
 ![](https://i.imgur.com/8AHNuje.png)
 
@@ -15,6 +15,8 @@ You will want to type all your inputs appropriately
 * boolean - [boolean]
 * any 'reference' - [hashtable]
 * enum - create a validation set
+
+In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body.
 
 ```
 function New-CWMTicketTask {
