@@ -23,6 +23,8 @@ You will want to type all your inputs appropriately
 
 In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body. We can add `parentId` as an alias to help with discovery.
 
+We don't have any parameters we need to skip so we can remove that.
+
 ```
 function New-CWMTicketTask {
     # 2020.4
