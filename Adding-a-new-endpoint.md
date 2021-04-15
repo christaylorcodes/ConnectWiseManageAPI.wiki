@@ -6,6 +6,8 @@ You should be able to easily add new endpoints using one of the templates provid
 Choose the template that matches the action you are taking (Get, New, Update, Remove) and update it with the needed information.
 I have an example of doing this for contacts.
 
+[New-CWMTicketTask](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Using-a-template-to-create-New-CWMTicketTask)
+
 [Update-CWMContact](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Using-a-template-to-create-Update-CWMContact)
 
 [Remove-CWMContact](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Using-a-template-to-create-Remove-CWMContact)
