@@ -7,6 +7,7 @@ Choose the template that matches the action you are taking (Get, New, Update, Re
 I have an example of doing this for contacts.
 
 [Update-CWMContact](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Using-a-template-to-create-Update-CWMContact)
+
 [Remove-CWMContact](https://github.com/christaylorcodes/ConnectWiseManageAPI/wiki/Using-a-template-to-create-Remove-CWMContact)
 
 Once you have things sorted out send us a pull request and let us know what cool things you did with it.
