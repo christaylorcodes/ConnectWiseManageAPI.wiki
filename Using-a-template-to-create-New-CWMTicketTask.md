@@ -1,6 +1,11 @@
 We will start by pulling up the [New-CWMTemplate](https://github.com/christaylorcodes/ConnectWiseManageAPI/blob/master/Templates/New-CWMTemplate.ps1) and, opening up the [API documentation](https://developer.connectwise.com/Products/Manage/REST) for the endpoint we are working with.
 
-We create a new file New-CWMTicketTask.ps1 in the appropriate directory and, update the function name to match. We then want to update the <URI> to match the endpoint we are using.
+We create a new file New-CWMTicketTask.ps1 in the appropriate directory and, update the function name to match. 
+
+Update the function with the version of the API you are using. It can be found at the top of the docs.
+![](https://i.imgur.com/gioDsid.png)
+
+We then want to update the <URI> to match the endpoint we are using.
 
 ![](https://i.imgur.com/s8V1juH.png)
 
