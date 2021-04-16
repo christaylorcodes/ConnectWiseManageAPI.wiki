@@ -20,4 +20,4 @@ function Remove-CWMContact {
     return Invoke-CWMDeleteMaster -Endpoint $Endpoint
 }
 ```
-Remove enpoints are easy as the is nothing else that needs to be changed. This endpoint should be working now. Now we just need to [make documentation]()
+Remove endpoints are easy as the is nothing else that needs to be changed. This endpoint should be working now. Now we just need to [make documentation]()
