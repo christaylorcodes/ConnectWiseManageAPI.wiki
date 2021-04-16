@@ -23,8 +23,6 @@ You will want to type all your inputs appropriately
 
 Set all required parameters as mandatory.
 
-In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body. We can add `parentId` as an alias to help with discovery.
-
 We don't have any parameters we need to skip so we can remove that.
 
 ```
@@ -34,8 +32,8 @@ function New-CWMTicketTask {
     [CmdletBinding(SupportsShouldProcess, ConfirmImpact='Medium')]
     param(
         [Parameter(Mandatory=$true)]
-        [Alias('parentId')]
-        [int]$ticketId,
+        [Alias('ticketId')]
+        [int]$parentId,
         [int]$id,
         [string]$notes,
         [boolean]$closedFlag,
@@ -49,8 +47,7 @@ function New-CWMTicketTask {
         [hashtable]$_info
     )
 
-    $URI = "https://$($script:CWMServerConnection.Server)/v4_6_release/apis/3.0/service/tickets/$($ticketId)/tasks"
-
-    return Invoke-CWMNewMaster -Arguments $PsBoundParameters -URI $URI
+    $Endpoint = "/service/tickets/$($parentId)/tasks"
+    return Invoke-CWMNewMaster -Arguments $PsBoundParameters -Endpoint $Endpoint
 }
 ```
