@@ -2,7 +2,7 @@ We will start by pulling up the [Update-CWMTemplate](https://github.com/christay
 and, opening up the [API documentation](https://developer.connectwise.com/Products/Manage/REST#/Contacts/patchCompanyContactsById) for the endpoint we are working with.
 
 We create a new file `Update-CWMContact.ps1` in the appropriate directory and, update the function name to match.
-We then want to update the `<URI>` to match the endpoint we are using.
+We then want to update the `<Endpoint>` to match the endpoint we are using.
 
 ![](https://i.imgur.com/eizrd9K.jpg)
 
