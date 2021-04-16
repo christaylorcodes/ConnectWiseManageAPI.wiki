@@ -21,6 +21,8 @@ You will want to type all your inputs appropriately
 * any 'reference' - [hashtable]
 * enum - create a validation set
 
+Set all required parameters as mandatory.
+
 In this case, the `parentId` in the URL is the same as the `ticketId` in the body so we will use the body variable to set the URL parameter as well. This allows us to have one parameter instead of two and so we don't have to 'skip' the `parentId` parameter when creating the body. We can add `parentId` as an alias to help with discovery.
 
 We don't have any parameters we need to skip so we can remove that.
@@ -31,13 +33,14 @@ function New-CWMTicketTask {
     [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSShouldProcess', '', Justification = 'Used by sub-function')]
     [CmdletBinding(SupportsShouldProcess, ConfirmImpact='Medium')]
     param(
-        [int]$id,
+        [Parameter(Mandatory=$true)]
         [Alias('parentId')]
         [int]$ticketId,
+        [int]$id,
         [string]$notes,
         [boolean]$closedFlag,
         [int]$priority,
-        [hashtable]$schedule,
+        [hastable]$schedule,
         [hashtable]$code,
         [string]$resolution,
         [ValidateSet('Transfer', 'Delete', 'Done')]
